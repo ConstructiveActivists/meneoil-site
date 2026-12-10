@@ -565,11 +565,12 @@ h3 { font-size: var(--t-h3); }
 .foot__powered { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; }
 .foot__powered img { display: block; height: 20px; width: auto; opacity: 0.78; }
 
-/* El logo de Xereno es un lockup cuadrado sobre fondo oscuro: a 20 px de alto
-   mide 20 px de ancho y su palabra queda en 6 px, ilegible. Se publica solo
-   la marca, recortada y con el fondo quitado, y el nombre va en tipografia
-   de la pagina. Falta el lockup horizontal para fondo claro. */
-.foot__marca { margin-left: -6px; color: var(--ink); font-weight: 600; }
+/* Desde el 10 dic 2026 el pie lleva el logotipo horizontal de Xereno, que
+   trae la palabra dibujada y se lee a 22 px. Antes iba solo la marca y el
+   nombre en tipografia, porque el lockup cuadrado dejaba la palabra en 6 px.
+   El archivo es el 'blanco' de su sitio recoloreado a su tinta (#0A0D12),
+   que es la misma que usa su favicon: el pie de MENE es blanco. */
+.foot__xereno { height: 22px; }
 
 /* ------------------------------------------------------------- el equipo */
 
