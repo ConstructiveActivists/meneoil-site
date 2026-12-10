@@ -564,4 +564,40 @@ h3 { font-size: var(--t-h3); }
 .foot__mark img { height: 34px; width: auto; display: block; }
 .foot__powered { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; }
 .foot__powered img { display: block; height: 20px; width: auto; opacity: 0.78; }
-.foot__wordmark { font-weight: 700; letter-spacing: 0.04em; color: var(--ink-2); }
+
+/* El logo de Xereno es un lockup cuadrado sobre fondo oscuro: a 20 px de alto
+   mide 20 px de ancho y su palabra queda en 6 px, ilegible. Se publica solo
+   la marca, recortada y con el fondo quitado, y el nombre va en tipografia
+   de la pagina. Falta el lockup horizontal para fondo claro. */
+.foot__marca { margin-left: -6px; color: var(--ink); font-weight: 600; }
+
+/* ------------------------------------------------------------- el equipo */
+
+/* Iniciales, no foto. Dos razones: no existe ninguna foto de ella en Drive
+   ni en los repositorios, y la lamina de equipo del deck interno ya resolvio
+   esto igual (circulos con MC, GO, LT). Una foto de una persona necesita su
+   permiso tanto como su nombre. */
+.equipo { display: grid; gap: 32px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+
+.persona { display: flex; gap: 20px; align-items: flex-start; }
+.persona__ini {
+  flex: 0 0 auto; width: 60px; height: 60px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--green-pale); border: 1px solid var(--green-pale-rule);
+  color: var(--green); font-weight: 600; font-size: 1.0625rem; letter-spacing: 0.04em;
+}
+
+/* La foto ocupa el mismo hueco que las iniciales, por si alguna persona no
+   tiene una. object-fit:cover evita que se deforme si el recorte no es
+   exactamente cuadrado. */
+.persona__foto {
+  flex: 0 0 auto; width: 60px; height: 60px; border-radius: 50%;
+  object-fit: cover; display: block;
+}
+.persona__cargo { margin: 0 0 2px; }
+.persona h3 { font-size: var(--t-card); margin: 0 0 10px; }
+.persona p { margin: 0 0 12px; color: var(--ink-2); font-size: var(--t-small); max-width: 46ch; }
+.persona ul { list-style: none; margin: 0; padding: 0; font-size: var(--t-small); color: var(--ink-2); }
+.persona ul li { padding-left: 15px; position: relative; }
+.persona ul li::before { content: "·"; position: absolute; left: 4px; color: var(--rule-2); }
+
