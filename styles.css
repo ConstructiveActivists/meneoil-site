@@ -596,6 +596,16 @@ h3 { font-size: var(--t-h3); }
   object-fit: cover; display: block;
 }
 .persona__cargo { margin: 0 0 2px; }
+
+/* Segunda linea de cargo, para quien ademas dirige otra empresa (Juan Parra,
+   10 dic 2026). Va en tinta apagada y sin versalitas: la linea verde dice que
+   hace en MENE, esta dice de donde viene. Dos lineas verdes iguales se leerian
+   como un solo cargo partido en dos. */
+.persona__cargo2 {
+  margin: 0 0 4px;
+  font-size: var(--t-small);
+  color: var(--ink-2);
+}
 .persona h3 { font-size: var(--t-card); margin: 0 0 10px; }
 .persona p { margin: 0 0 12px; color: var(--ink-2); font-size: var(--t-small); max-width: 46ch; }
 .persona ul { list-style: none; margin: 0; padding: 0; font-size: var(--t-small); color: var(--ink-2); }
